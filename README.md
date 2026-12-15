@@ -1,6 +1,6 @@
 # Testing Landsat 30 m imagery to monitor tropical glacier extinction
 
-This study uses Landsat and Sentinel-2 imagery, and Normalised-Difference Snow Index (NDSI), to date the extinction of La Corona glacier, in Sierra Nevada de Mérida, Venezuela, and measure the Landsat (30 m) uncertainty range for detecting very small ice bodies.
+This study uses Landsat and Sentinel-2 imagery, and Normalised Difference Snow Index (NDSI), to date the extinction of La Corona glacier, in Sierra Nevada de Mérida, Venezuela, and measure the Landsat (30 m) uncertainty range for detecting very small ice bodies.
 
 ## Repository structure
 

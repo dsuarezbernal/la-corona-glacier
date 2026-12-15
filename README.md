@@ -36,4 +36,3 @@ Run the two notebooks one at a time: `01_data.ipynb` overwrites NetCDF files tha
 ## Notes
 
 - Scene selection includes a visual quality check. The decisions (selected dates and rejected dates with reason codes C cloud, H haze, S shadow, N fresh snow, D data gap) are written in `01_data.ipynb` and saved in `tables/`, so re-running reproduces the same scenes.
-- [Add anything else you want the reader to know.]
